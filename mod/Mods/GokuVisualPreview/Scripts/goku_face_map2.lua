@@ -1,0 +1,31 @@
+-- Claude 2026-10-23 v2: entry = copy path, or {copy path, {original material index for each copy slot}}. Original mesh -> copy with the DBSZ face morphs (GokuFace2_P). face = face only, faceMuscle = muscular + face. Generated, do not edit.
+return {
+ face={
+  ["/Game/GokuBlack/BlackGod/Mesh/BlackGod_ALS.BlackGod_ALS"]={"/Game/GokuFace/GokuBlack/BlackGod/Mesh/BlackGod_ALS.BlackGod_ALS",{1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,18,19,15,20}},
+  ["/Game/GokuBlack/BlackGod/Mesh/BlackGod_Flight.BlackGod_Flight"]={"/Game/GokuFace/GokuBlack/BlackGod/Mesh/BlackGod_Flight.BlackGod_Flight",{1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,18,19,15,20}},
+  ["/Game/GokuBlack/BlackGod_Damaged/Mesh/BlackGod_Damaged_ALS.BlackGod_Damaged_ALS"]={"/Game/GokuFace/GokuBlack/BlackGod_Damaged/Mesh/BlackGod_Damaged_ALS.BlackGod_Damaged_ALS",{1,2,3,4,5,6,7,8,9,10,11,12,13,15,16,17,18,14,19}},
+  ["/Game/GokuBlack/BlackGod_Damaged/Mesh/BlackGod_Damaged_Flight.BlackGod_Damaged_Flight"]={"/Game/GokuFace/GokuBlack/BlackGod_Damaged/Mesh/BlackGod_Damaged_Flight.BlackGod_Damaged_Flight",{1,2,3,4,5,6,7,8,9,10,11,12,13,15,16,17,18,14,19}},
+  ["/Game/GokuBlack/Head_BlackGod/Mesh/Head_BlackGod_ALS.Head_BlackGod_ALS"]={"/Game/GokuFace/GokuBlack/Head_BlackGod/Mesh/Head_BlackGod_ALS.Head_BlackGod_ALS",{1,2,3,4,6,7,8,9,5,10}},
+  ["/Game/GokuBlack/Head_BlackGod/Mesh/Head_BlackGod_Flight.Head_BlackGod_Flight"]={"/Game/GokuFace/GokuBlack/Head_BlackGod/Mesh/Head_BlackGod_Flight.Head_BlackGod_Flight",{1,2,3,4,6,7,8,9,5,10}},
+  ["/Game/GokuBlack/Head_BlackGod_Damaged/Mesh/Head_BlackGod_Damaged_ALS.Head_BlackGod_Damaged_ALS"]={"/Game/GokuFace/GokuBlack/Head_BlackGod_Damaged/Mesh/Head_BlackGod_Damaged_ALS.Head_BlackGod_Damaged_ALS",{1,2,3,4,6,7,8,9,5,10}},
+  ["/Game/GokuBlack/Head_BlackGod_Damaged/Mesh/Head_BlackGod_Damaged_Flight.Head_BlackGod_Damaged_Flight"]={"/Game/GokuFace/GokuBlack/Head_BlackGod_Damaged/Mesh/Head_BlackGod_Damaged_Flight.Head_BlackGod_Damaged_Flight",{1,2,3,4,6,7,8,9,5,10}},
+  ["/Game/GokuBlack/Head_BlackMUI/Mesh/Head_BlackMUI_ALS.Head_BlackMUI_ALS"]="/Game/GokuFace/GokuBlack/Head_BlackMUI/Mesh/Head_BlackMUI_ALS.Head_BlackMUI_ALS",
+  ["/Game/GokuBlack/Head_BlackMUI/Mesh/Head_BlackMUI_Flight.Head_BlackMUI_Flight"]="/Game/GokuFace/GokuBlack/Head_BlackMUI/Mesh/Head_BlackMUI_Flight.Head_BlackMUI_Flight",
+  ["/Game/GokuBlack/Head_BlackMUI_Damaged/Mesh/Head_BlackMUI_Damaged_ALS.Head_BlackMUI_Damaged_ALS"]="/Game/GokuFace/GokuBlack/Head_BlackMUI_Damaged/Mesh/Head_BlackMUI_Damaged_ALS.Head_BlackMUI_Damaged_ALS",
+  ["/Game/GokuBlack/Head_BlackMUI_Damaged/Mesh/Head_BlackMUI_Damaged_Flight.Head_BlackMUI_Damaged_Flight"]="/Game/GokuFace/GokuBlack/Head_BlackMUI_Damaged/Mesh/Head_BlackMUI_Damaged_Flight.Head_BlackMUI_Damaged_Flight",
+  ["/Game/GokuBlack/Head_BlackUI/Mesh/Head_BlackUI_ALS.Head_BlackUI_ALS"]="/Game/GokuFace/GokuBlack/Head_BlackUI/Mesh/Head_BlackUI_ALS.Head_BlackUI_ALS",
+  ["/Game/GokuBlack/Head_BlackUI/Mesh/Head_BlackUI_Flight.Head_BlackUI_Flight"]="/Game/GokuFace/GokuBlack/Head_BlackUI/Mesh/Head_BlackUI_Flight.Head_BlackUI_Flight",
+  ["/Game/GokuBlack/Head_BlackUI_Damaged/Mesh/Head_BlackUI_Damaged_ALS.Head_BlackUI_Damaged_ALS"]="/Game/GokuFace/GokuBlack/Head_BlackUI_Damaged/Mesh/Head_BlackUI_Damaged_ALS.Head_BlackUI_Damaged_ALS",
+  ["/Game/GokuBlack/Head_BlackUI_Damaged/Mesh/Head_BlackUI_Damaged_Flight.Head_BlackUI_Damaged_Flight"]="/Game/GokuFace/GokuBlack/Head_BlackUI_Damaged/Mesh/Head_BlackUI_Damaged_Flight.Head_BlackUI_Damaged_Flight",
+ },
+ faceMuscle={
+  ["/Game/GokuBlack/BlackMUI/Mesh/BlackMUI_ALS.BlackMUI_ALS"]="/Game/GokuFace/GokuBlack/BlackMUI/Mesh/BlackMUI_ALS.BlackMUI_ALS",
+  ["/Game/GokuBlack/BlackMUI/Mesh/BlackMUI_Flight.BlackMUI_Flight"]="/Game/GokuFace/GokuBlack/BlackMUI/Mesh/BlackMUI_Flight.BlackMUI_Flight",
+  ["/Game/GokuBlack/BlackMUI_Damaged/Mesh/BlackMUI_Damaged_ALS.BlackMUI_Damaged_ALS"]="/Game/GokuFace/GokuBlack/BlackMUI_Damaged/Mesh/BlackMUI_Damaged_ALS.BlackMUI_Damaged_ALS",
+  ["/Game/GokuBlack/BlackMUI_Damaged/Mesh/BlackMUI_Damaged_Flight.BlackMUI_Damaged_Flight"]="/Game/GokuFace/GokuBlack/BlackMUI_Damaged/Mesh/BlackMUI_Damaged_Flight.BlackMUI_Damaged_Flight",
+  ["/Game/GokuBlack/BlackUI/Mesh/BlackUI_ALS.BlackUI_ALS"]="/Game/GokuFace/GokuBlack/BlackUI/Mesh/BlackUI_ALS.BlackUI_ALS",
+  ["/Game/GokuBlack/BlackUI/Mesh/BlackUI_Flight.BlackUI_Flight"]="/Game/GokuFace/GokuBlack/BlackUI/Mesh/BlackUI_Flight.BlackUI_Flight",
+  ["/Game/GokuBlack/BlackUI_Damaged/Mesh/BlackUI_Damaged_ALS.BlackUI_Damaged_ALS"]="/Game/GokuFace/GokuBlack/BlackUI_Damaged/Mesh/BlackUI_Damaged_ALS.BlackUI_Damaged_ALS",
+  ["/Game/GokuBlack/BlackUI_Damaged/Mesh/BlackUI_Damaged_Flight.BlackUI_Damaged_Flight"]="/Game/GokuFace/GokuBlack/BlackUI_Damaged/Mesh/BlackUI_Damaged_Flight.BlackUI_Damaged_Flight",
+ },
+}

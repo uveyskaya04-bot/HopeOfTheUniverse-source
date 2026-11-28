@@ -1,0 +1,3 @@
+GokuMod : 1
+GokuVisualPreview : 1
+GokuKameMenu : 1

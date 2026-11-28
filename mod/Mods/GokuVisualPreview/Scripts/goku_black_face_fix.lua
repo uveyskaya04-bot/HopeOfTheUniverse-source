@@ -1,0 +1,20 @@
+-- Original Black face/eye graphs with compiled morph-target usage. No added emissive light.
+return {
+ ["/Game/GokuBlack/Materials/M_14f0397574680d7e806c.M_14f0397574680d7e806c"]="/Game/GokuBlackFaceCompat/Materials/M_14f0397574680d7e806c_Morph.M_14f0397574680d7e806c_Morph",
+ ["/Game/GokuBlack/Materials/M_1ce67477e524ce27d9bb.M_1ce67477e524ce27d9bb"]="/Game/GokuBlackFaceCompat/Materials/M_1ce67477e524ce27d9bb_Morph.M_1ce67477e524ce27d9bb_Morph",
+ ["/Game/GokuBlack/Materials/M_259887b7bf6880a89449.M_259887b7bf6880a89449"]="/Game/GokuBlackFaceCompat/Materials/M_259887b7bf6880a89449_Morph.M_259887b7bf6880a89449_Morph",
+ ["/Game/GokuBlack/Materials/M_284f4593122351d2c894.M_284f4593122351d2c894"]="/Game/GokuBlackFaceCompat/Materials/M_284f4593122351d2c894_Morph.M_284f4593122351d2c894_Morph",
+ ["/Game/GokuBlack/Materials/M_2c417f077e2c9634671d.M_2c417f077e2c9634671d"]="/Game/GokuBlackFaceCompat/Materials/M_2c417f077e2c9634671d_Morph.M_2c417f077e2c9634671d_Morph",
+ ["/Game/GokuBlack/Materials/M_3d2694f68591fa2bbe71.M_3d2694f68591fa2bbe71"]="/Game/GokuBlackFaceCompat/Materials/M_3d2694f68591fa2bbe71_Morph.M_3d2694f68591fa2bbe71_Morph",
+ ["/Game/GokuBlack/Materials/M_512280c264ede468a890.M_512280c264ede468a890"]="/Game/GokuBlackFaceCompat/Materials/M_512280c264ede468a890_Morph.M_512280c264ede468a890_Morph",
+ ["/Game/GokuBlack/Materials/M_6a0cc1e78a584b308800.M_6a0cc1e78a584b308800"]="/Game/GokuBlackFaceCompat/Materials/M_6a0cc1e78a584b308800_Morph.M_6a0cc1e78a584b308800_Morph",
+ ["/Game/GokuBlack/Materials/M_6d413950152e4bfd4807.M_6d413950152e4bfd4807"]="/Game/GokuBlackFaceCompat/Materials/M_6d413950152e4bfd4807_Morph.M_6d413950152e4bfd4807_Morph",
+ ["/Game/GokuBlack/Materials/M_77c2b5f5bcf2dbe17eff.M_77c2b5f5bcf2dbe17eff"]="/Game/GokuBlackFaceCompat/Materials/M_77c2b5f5bcf2dbe17eff_Morph.M_77c2b5f5bcf2dbe17eff_Morph",
+ ["/Game/GokuBlack/Materials/M_9330d957e09300f143e8.M_9330d957e09300f143e8"]="/Game/GokuBlackFaceCompat/Materials/M_9330d957e09300f143e8_Morph.M_9330d957e09300f143e8_Morph",
+ ["/Game/GokuBlack/Materials/M_997d9dd105f2da3c567c.M_997d9dd105f2da3c567c"]="/Game/GokuBlackFaceCompat/Materials/M_997d9dd105f2da3c567c_Morph.M_997d9dd105f2da3c567c_Morph",
+ ["/Game/GokuBlack/Materials/M_9c4eba8d8902279c92f5.M_9c4eba8d8902279c92f5"]="/Game/GokuBlackFaceCompat/Materials/M_9c4eba8d8902279c92f5_Morph.M_9c4eba8d8902279c92f5_Morph",
+ ["/Game/GokuBlack/Materials/M_b0c0cb381bbd6cc6f0cc.M_b0c0cb381bbd6cc6f0cc"]="/Game/GokuBlackFaceCompat/Materials/M_b0c0cb381bbd6cc6f0cc_Morph.M_b0c0cb381bbd6cc6f0cc_Morph",
+ ["/Game/GokuBlack/Materials/M_bd97ed7e343a01f8a2b3.M_bd97ed7e343a01f8a2b3"]="/Game/GokuBlackFaceCompat/Materials/M_bd97ed7e343a01f8a2b3_Morph.M_bd97ed7e343a01f8a2b3_Morph",
+ ["/Game/GokuBlack/Materials/M_f41f5ee2f6c48156c38c.M_f41f5ee2f6c48156c38c"]="/Game/GokuBlackFaceCompat/Materials/M_f41f5ee2f6c48156c38c_Morph.M_f41f5ee2f6c48156c38c_Morph",
+ ["/Game/GokuBlack/Materials/M_f7d9eb7691cea6e24cc4.M_f7d9eb7691cea6e24cc4"]="/Game/GokuBlackFaceCompat/Materials/M_f7d9eb7691cea6e24cc4_Morph.M_f7d9eb7691cea6e24cc4_Morph",
+}
